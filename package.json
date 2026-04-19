@@ -1,0 +1,30 @@
+{
+  "name": "space-evolution",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "bitecs": "latest",
+    "comlink": "latest",
+    "dexie": "latest",
+    "three": "latest"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "^25.5.2",
+    "@types/three": "^0.183.1",
+    "fake-indexeddb": "^6.2.5",
+    "typescript": "latest",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}
